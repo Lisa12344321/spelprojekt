@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://qyiyiu4oa7rm" path="res://scenes/player.tscn" id="1_yqjtg"]
 [ext_resource type="Texture2D" uid="uid://b0wqhrgjk3t5q" path="res://assets/sprites/world_tileset.png" id="2_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://bqgfajl0kas5q" path="res://scenes/platform.tscn" id="3_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://bohlr3v5ydgu2" path="res://scenes/coin.tscn" id="4_lbhrr"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_feb5d"]
 texture = ExtResource("2_lnu2h")
@@ -233,3 +234,21 @@ position = Vector2(349, 38)
 root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_iywne")
 autoplay = &"move"
+
+[node name="Coin" parent="." unique_id=1592199796 instance=ExtResource("4_lbhrr")]
+position = Vector2(98, 135)
+
+[node name="Coin2" parent="." unique_id=1874896805 instance=ExtResource("4_lbhrr")]
+position = Vector2(115, 135)
+
+[node name="Coin3" parent="." unique_id=651071732 instance=ExtResource("4_lbhrr")]
+position = Vector2(132, 135)
+
+[node name="Coin4" parent="." unique_id=1725532665 instance=ExtResource("4_lbhrr")]
+position = Vector2(328, 136)
+
+[node name="Coin5" parent="." unique_id=1713481593 instance=ExtResource("4_lbhrr")]
+position = Vector2(152, 7)
+
+[node name="Coin6" parent="." unique_id=465360740 instance=ExtResource("4_lbhrr")]
+position = Vector2(394, 22)

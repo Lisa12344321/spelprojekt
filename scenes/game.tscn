@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://bohlr3v5ydgu2" path="res://scenes/coin.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://t17qx2hoikcu" path="res://scenes/killzone.tscn" id="5_iywne"]
 [ext_resource type="PackedScene" uid="uid://dsto4najuhmg1" path="res://scenes/slime.tscn" id="6_p57ef"]
+[ext_resource type="FontFile" uid="uid://cip24ea30wj40" path="res://assets/fonts/PixelOperator8.ttf" id="7_u5sy4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_feb5d"]
 texture = ExtResource("2_lnu2h")
@@ -273,3 +274,13 @@ autoplay = &"move"
 
 [node name="Slime" parent="." unique_id=2078021517 instance=ExtResource("6_p57ef")]
 position = Vector2(288, 132)
+
+[node name="Label" type="Label" parent="." unique_id=352428101]
+offset_left = -88.0
+offset_top = 42.0
+offset_right = 2.0
+offset_bottom = 56.0
+theme_override_colors/font_color = Color(0.09803922, 0.3137255, 0.7529412, 1)
+theme_override_fonts/font = ExtResource("7_u5sy4")
+theme_override_font_sizes/font_size = 8
+text = "SPACE TO JUMP"
